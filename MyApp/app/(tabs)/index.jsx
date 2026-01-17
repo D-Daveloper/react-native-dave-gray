@@ -1,42 +1,40 @@
-import { View, Text, StyleSheet, ImageBackground } from "react-native";
-import React from "react";
+import { View, Text, StyleSheet, ImageBackground } from 'react-native'
 
-import icedCoffeeImg from "@/assets/images/iced-coffee.png";
+import icedCoffeeImg from "@/assets/images/iced-coffee.png"
 
-const App = () => {
+const app = () => {
   return (
     <View style={styles.container}>
       <ImageBackground
         source={icedCoffeeImg}
         resizeMode="cover"
         style={styles.image}
-      ></ImageBackground>
-      <Text style={styles.text}>Coffe Shop</Text>
+      >
+        <Text style={styles.text}>Coffee Shop</Text>
+      </ImageBackground>
     </View>
-  );
-};
+  )
+}
 
-export default App;
+export default app
 
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    flexDirection: "column",
+    flexDirection: 'column',
   },
   image: {
-    width: "100%",
-    height: "100%",
+    width: '100%',
+    height: '100%',
     flex: 1,
-    resizeMode: "cover",
-    justifyContent: "center",
+    resizeMode: 'cover',
+    justifyContent: 'center',
   },
   text: {
-    color: "white",
+    color: 'white',
     fontSize: 42,
-    fontWeight: "bold",
-    textAlign: "center",
-    backgroundColor:'rgba(0,0,0,0.5)',
-    textAlignVertical:'center',
-    alignSelf:'center'
-  },
-});
+    fontWeight: 'bold',
+    textAlign: 'center',
+    backgroundColor: 'rgba(0,0,0,0.5)',
+  }
+})
